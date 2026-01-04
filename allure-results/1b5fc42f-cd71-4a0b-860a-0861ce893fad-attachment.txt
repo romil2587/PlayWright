@@ -1,0 +1,19 @@
+[ 'ZARA COAT 3', 'ADIDAS ORIGINAL', 'iphone 13 pro' ]
+3
+[ ' British Indian Ocean Territory', ' India', ' Indonesia' ]
+3
+romils@gmail.com
+ Thankyou for the order. 
+ | 69513048c941646b7a6aee44 | 
+[
+  '69513048c941646b7a6aee44',
+  '6951295fc941646b7a6ada21',
+  '695124f7c941646b7a6aceab',
+  '695124d0c941646b7a6ace14',
+  '6950edd5c941646b7a6a46aa',
+  '6950ed19c941646b7a6a44d2',
+  '6950e9fec941646b7a6a3eb2',
+  '6950e93ac941646b7a6a3d36'
+]
+8
+69513048c941646b7a6aee44
